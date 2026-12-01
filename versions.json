@@ -106,10 +106,10 @@
       "version": "2026.14"
     },
     "reolink-cli-bin": {
-      "version": "0.21.0",
-      "gitref": "refs/tags/v0.21.0",
-      "revision": "86b501177750178ab1e717edbb7cada8c325f6c4",
-      "url": "https://github.com/reolink/reolink-cli/releases/tag/v0.21.0"
+      "version": "0.24.1",
+      "gitref": "refs/tags/v0.24.1",
+      "revision": "fd2eb13186ce347264cf1d5e626f49d10c35f0c6",
+      "url": "https://github.com/reolink/reolink-cli/releases/tag/v0.24.1"
     },
     "richmond-council-rss": {
       "version": "0.0.6",
