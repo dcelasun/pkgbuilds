@@ -22,10 +22,10 @@
       "version": "1.2.3"
     },
     "commafeed": {
-      "version": "7.5.3",
-      "gitref": "refs/tags/7.5.3",
-      "revision": "7da039503a38eb19dc822cd23200ed43b97a519f",
-      "url": "https://github.com/Athou/commafeed/releases/tag/7.5.3"
+      "version": "7.6.1",
+      "gitref": "refs/tags/7.6.1",
+      "revision": "79290887d3da9528042c6d1c3af1f82e1268e7ae",
+      "url": "https://github.com/Athou/commafeed/releases/tag/7.6.1"
     },
     "downlords-faf-client": {
       "version": "2026.11.2",
