@@ -91,10 +91,10 @@
       "url": "https://github.com/alibaba/open-code-review/releases/tag/v1.14.8"
     },
     "openscad-bosl2": {
-      "version": "2.0.790",
-      "gitref": "refs/tags/v2.0.790",
-      "revision": "2d4ebeb88bea9a332de0fcca8b8d2f67b691f9ea",
-      "url": "https://github.com/BelfrySCAD/BOSL2/releases/tag/v2.0.790"
+      "version": "2.0.791",
+      "gitref": "refs/tags/v2.0.791",
+      "revision": "9d2cf8ed906c611c499a3974f8b26cfe89612f53",
+      "url": "https://github.com/BelfrySCAD/BOSL2/releases/tag/v2.0.791"
     },
     "owntracks-frontend": {
       "version": "2.15.3",
