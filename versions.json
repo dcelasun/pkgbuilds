@@ -49,10 +49,10 @@
       "version": "2026.3.1"
     },
     "kepubify-bin": {
-      "version": "5.0.0",
-      "gitref": "refs/tags/v5.0.0",
-      "revision": "29f338fe1239f3aa61e9df606fe3c5b9bda30362",
-      "url": "https://github.com/pgaskin/kepubify/releases/tag/v5.0.0"
+      "version": "5.1.0",
+      "gitref": "refs/tags/v5.1.0",
+      "revision": "a6f2d71fdad309384e7df31c043bf7ec3a859e82",
+      "url": "https://github.com/pgaskin/kepubify/releases/tag/v5.1.0"
     },
     "knbud": {
       "version": "1.0.4",
