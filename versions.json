@@ -37,7 +37,7 @@
       "version": "2.7.2"
     },
     "firefox-vaapi": {
-      "version": "161.0.1"
+      "version": "162.0"
     },
     "golangci-lint-v1-bin": {
       "version": "1.64.8",
