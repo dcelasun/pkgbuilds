@@ -112,10 +112,10 @@
       "url": "https://github.com/reolink/reolink-cli/releases/tag/v0.24.2"
     },
     "richmond-council-rss": {
-      "version": "0.0.6",
-      "gitref": "refs/tags/v0.0.6",
-      "revision": "7152e60fe61255a8e7d888ea258a47d44f0d4ebc",
-      "url": "https://github.com/dcelasun/richmond-council-rss/releases/tag/v0.0.6"
+      "version": "0.0.7",
+      "gitref": "refs/tags/v0.0.7",
+      "revision": "2d6e529cf770d440dd2c9d6e35dc803aae73f1b8",
+      "url": "https://github.com/dcelasun/richmond-council-rss/releases/tag/v0.0.7"
     },
     "ssmtp": {
       "version": "2.66",
