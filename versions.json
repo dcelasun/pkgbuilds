@@ -55,10 +55,10 @@
       "url": "https://github.com/pgaskin/kepubify/releases/tag/v5.1.0"
     },
     "knbud": {
-      "version": "1.0.5",
-      "gitref": "refs/tags/v1.0.5",
-      "revision": "faad52531b741128201522dc411e10927b287767",
-      "url": "https://github.com/dcelasun/knbud/releases/tag/v1.0.5"
+      "version": "1.0.6",
+      "gitref": "refs/tags/v1.0.6",
+      "revision": "8293a0fb7f05fcc8197e0c85cb2d35fcfbcad350",
+      "url": "https://github.com/dcelasun/knbud/releases/tag/v1.0.6"
     },
     "kodi-nfo-generator": {
       "version": "0.1.1",
