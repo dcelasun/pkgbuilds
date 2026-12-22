@@ -91,10 +91,10 @@
       "url": "https://github.com/dcelasun/mullvad-socks5-proxy/releases/tag/v0.0.4"
     },
     "open-code-review": {
-      "version": "1.14.17",
-      "gitref": "refs/tags/v1.14.17",
-      "revision": "01d5bbe88f17085b23afd84d709a11893450f07b",
-      "url": "https://github.com/alibaba/open-code-review/releases/tag/v1.14.17"
+      "version": "1.15.0",
+      "gitref": "refs/tags/v1.15.0",
+      "revision": "09fa91dba6212dee60c857349dcb15321b2b99cb",
+      "url": "https://github.com/alibaba/open-code-review/releases/tag/v1.15.0"
     },
     "openscad-bosl2": {
       "version": "2.0.794",
