@@ -28,10 +28,10 @@
       "url": "https://github.com/Athou/commafeed/releases/tag/8.0.0"
     },
     "downlords-faf-client": {
-      "version": "2026.12.0",
-      "gitref": "refs/tags/v2026.12.0",
-      "revision": "d55d95554d920433701b4f55f0f8057f93b17871",
-      "url": "https://github.com/FAForever/downlords-faf-client/releases/tag/v2026.12.0"
+      "version": "2026.12.2",
+      "gitref": "refs/tags/v2026.12.2",
+      "revision": "f89813f18f44b79d3dff517c249cef693b31f795",
+      "url": "https://github.com/FAForever/downlords-faf-client/releases/tag/v2026.12.2"
     },
     "env0-cli-bin": {
       "version": "2.8.0"
