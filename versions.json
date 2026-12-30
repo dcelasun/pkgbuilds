@@ -46,10 +46,10 @@
       "url": "https://github.com/golangci/golangci-lint/releases/tag/v1.64.8"
     },
     "helixscreen-bin": {
-      "version": "1.1.6",
-      "gitref": "refs/tags/v1.1.6",
-      "revision": "2d231e66a84d53723695f437ae0086e135fb2f69",
-      "url": "https://github.com/prestonbrown/helixscreen/releases/tag/v1.1.6"
+      "version": "1.1.7",
+      "gitref": "refs/tags/v1.1.7",
+      "revision": "8b5ba733558215d15e4859789806f0e499c75cfa",
+      "url": "https://github.com/prestonbrown/helixscreen/releases/tag/v1.1.7"
     },
     "intellij-idea-ultimate-edition": {
       "version": "2026.3.2"
