@@ -13,10 +13,10 @@
       "revision": "258bf24a30ad4602c16c2df4373d7c848b3db992"
     },
     "aws-nuke-bin": {
-      "version": "3.69.1",
-      "gitref": "refs/tags/v3.69.1",
-      "revision": "3abbf69802455670af56102faf5a6d2a61db66f7",
-      "url": "https://github.com/ekristen/aws-nuke/releases/tag/v3.69.1"
+      "version": "3.70.0",
+      "gitref": "refs/tags/v3.70.0",
+      "revision": "85dda930651fb8f3a137405e786f60ba62649db1",
+      "url": "https://github.com/ekristen/aws-nuke/releases/tag/v3.70.0"
     },
     "basemark": {
       "version": "1.2.3"
